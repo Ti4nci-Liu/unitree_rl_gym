@@ -15,3 +15,11 @@ task_registry.register( "go2", LeggedRobot, GO2RoughCfg(), GO2RoughCfgPPO())
 task_registry.register( "h1", H1Robot, H1RoughCfg(), H1RoughCfgPPO())
 task_registry.register( "h1_2", H1_2Robot, H1_2RoughCfg(), H1_2RoughCfgPPO())
 task_registry.register( "g1", G1Robot, G1RoughCfg(), G1RoughCfgPPO())
+
+#############################################################################
+# New Tasks
+from legged_gym.envs.g1_23dof.g1_config import G1_23DOF_Cfg, G1_23DOF_PPO
+from legged_gym.envs.g1_23dof.g1_env import G1_23DOF
+
+task_registry.register( "g1_23dof", G1_23DOF, G1_23DOF_Cfg(), G1_23DOF_PPO())
+#############################################################################
